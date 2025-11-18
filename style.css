@@ -1,0 +1,163 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.color{
+    color: #ffffff;
+    background-color: #041b77;
+text-align: center;
+height: 70px;
+padding:20px;
+margin-bottom: 50px;
+width: 1400px;
+margin:auto ;
+margin-top: 20px;
+}
+.home{
+    color: #fefdfd;
+ font-size: small;
+    padding: 20px;
+}
+.about{
+     color: #fefdfd;
+     padding: 20px;
+     font-size: small;
+}
+.contact{
+    color: #fefdfd;
+    padding: 20px; 
+     font-size: small;
+}
+.service{
+    color: #fefdfd;
+    padding: 20px; 
+     font-size: small;
+}
+.row1{
+    background-color: #ed892b;
+    text-align: center;
+    height: 250px;
+}
+.welcome{
+    color: #fafafa;
+    padding: 40px;
+}
+.row{
+ 
+    color: #ffffff;
+}
+.white{
+  margin-top: 40px;
+    color: #ffffff;
+ border-radius: 50px;
+    background-color: #ed892b;   
+    width: 100px;
+    height: 40px;
+}
+.row2{
+    text-align: center;
+    margin-top: 30px;
+    border-top: 20px;
+}
+.row4{
+    width: 700px;
+    margin-left: 300px;
+    height: 3px;
+    background-color: #0331ff;
+    margin-top: 10px;
+}
+.texture{
+    color: #f08181;
+}
+.lorem{
+    margin-top: 20px;
+}
+.row3{
+    margin-top: 30px;
+    color: #8a2be2;
+    /* border-left: #0331ff; */
+    /* border-color: #f44ee8; */
+}
+.row5{
+
+height: 80px;
+margin: auto;
+width: 400px;  
+text-align: center;  
+margin-top: 30px;
+border-top: #ed892b;
+border-right: #0331ff;
+border-bottom: #0331ff;
+border-left: 6px solid #8a2be2;
+background-color: #f4f5f9;
+}
+.row6{
+    text-align: center;
+    color: #3189e1;
+}
+.demo{
+border-top: #0331ff;
+border-bottom: #0331ff;
+border-right: #0331ff;
+border-left: 3px solid lightblue;
+background-color: #ffffff;
+height: 50px;
+padding: 15px;
+margin-left: 20px;
+margin-right: 20px;
+margin-top: 20px;
+}
+.box{
+    background-color: #f4f5f9;
+    margin: 50px;
+    width: 750px;
+    margin-left:300px;
+    height: 300px;
+    box-shadow: inset;
+}
+.demo1{
+    border-top: #0331ff;
+    border-bottom: #0331ff;
+    border-right: #0331ff;
+    border-left: 3px solid lightblue;
+    height: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: #ffffff;
+    padding: 15px;
+    margin-top: 10px;
+}
+.demo2{
+    border-top: #0331ff;
+    border-bottom: #0331ff;
+    border-right: #0331ff;
+    border-left: 3px solid lightblue;
+    height: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: #ffffff;
+    padding: 15px;
+    margin-top: 10px;
+}
+.demo3{
+    border-top: #0331ff;
+    border-bottom: #0331ff;
+    border-right: #0331ff;
+    border-left: 3px solid lightblue;
+    height: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: #ffffff;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
