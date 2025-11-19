@@ -12,7 +12,6 @@ padding:20px;
 margin-bottom: 50px;
 width: 1400px;
 margin:auto ;
-margin-top: 20px;
 }
 .home{
     color: #fefdfd;
@@ -152,12 +151,61 @@ margin-top: 20px;
     padding: 15px;
     margin-top: 10px;
 }
+.center{
+    text-align: center;
+}
+.inbox{
+    text-align: center;
+    background-color: #f4f5f9;
+    margin-left: 400px;
+    margin-right: 400px;
+    height: 380px;
+}
+.demo4{
+    margin-right: 400px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.row7{
+    height: 30px;
+    width: 450px;
+}
+.row8{
+    height: 80px;
+    width: 450px;
+    padding: 30px;
+}
+.row9{
+    width: 450px;
+    height: 30px;
+    background-color:rgb(4, 119, 158);
+    color: #ffffff;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.button{
+    background-color: #05294a;
+    margin-top: 20px;
+    height: 150px;
+    padding: 50px;
 
-
-
-
-
-
-
-
-
+}
+.typograph{
+   
+    height: 60px;
+    margin-left: 320px;
+    margin-right: 320px;
+    padding: 15px;
+    border-top: #0331ff;
+    border-bottom: #0331ff;
+    border-right: #0331ff;
+    border-left: 5px solid #ffffff;
+    color: #ffffff;
+}
+.row10{
+    text-align: center;
+    background-color:#05294a;
+    color: #ffffff;
+    height: 50px;
+    padding: 30px;
+}
