@@ -10,27 +10,27 @@ text-align: center;
 height: 70px;
 padding:20px;
 margin-bottom: 50px;
-width: 1400px;
+/* width: 1400px; */
 margin:auto ;
 }
 .home{
     color: #fefdfd;
  font-size: small;
-    padding: 20px;
+     margin-left: 10px;
 }
 .about{
      color: #fefdfd;
-     padding: 20px;
+     margin-left: 10px;
      font-size: small;
 }
 .contact{
     color: #fefdfd;
-    padding: 20px; 
+     margin-left: 10px;
      font-size: small;
 }
 .service{
     color: #fefdfd;
-    padding: 20px; 
+     margin-left: 10px;
      font-size: small;
 }
 .row1{
@@ -61,7 +61,7 @@ margin:auto ;
 }
 .row4{
     width: 700px;
-    margin-left: 300px;
+    margin-left: 200px;
     height: 3px;
     background-color: #0331ff;
     margin-top: 10px;
@@ -71,6 +71,7 @@ margin:auto ;
 }
 .lorem{
     margin-top: 20px;
+    margin-left: 20px;
 }
 .row3{
     margin-top: 30px;
@@ -110,7 +111,7 @@ margin-top: 20px;
 .box{
     background-color: #f4f5f9;
     margin: 50px;
-    width: 750px;
+    width: 600px;
     margin-left:300px;
     height: 300px;
     box-shadow: inset;
@@ -153,11 +154,14 @@ margin-top: 20px;
 }
 .center{
     text-align: center;
+    margin-left: 100px;
+    margin-bottom: 10px;
+
 }
 .inbox{
     text-align: center;
     background-color: #f4f5f9;
-    margin-left: 400px;
+    margin-left: 350px;
     margin-right: 400px;
     height: 380px;
 }
@@ -168,20 +172,26 @@ margin-top: 20px;
 }
 .row7{
     height: 30px;
-    width: 450px;
+    width: 420px;
+    margin-left: 10px;
+    border-radius: 5px;
+
 }
 .row8{
     height: 80px;
-    width: 450px;
-    padding: 30px;
+    width: 420px;
+    padding: 10px;
+    border-radius: 10px;
+
 }
 .row9{
-    width: 450px;
+    width: 420px;
     height: 30px;
     background-color:rgb(4, 119, 158);
     color: #ffffff;
     margin-bottom: 20px;
     margin-top: 30px;
+    border-radius: 3px;
 }
 .button{
     background-color: #05294a;
@@ -192,7 +202,7 @@ margin-top: 20px;
 }
 .typograph{
    
-    height: 60px;
+    height: 70px;
     margin-left: 320px;
     margin-right: 320px;
     padding: 15px;
